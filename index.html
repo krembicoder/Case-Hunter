@@ -958,7 +958,7 @@ body::after{background:linear-gradient(115deg,transparent 0 22%,#4ecb8412 22% 34
 <svg width="0" height="0" style="position:absolute"><symbol id="crown" viewBox="0 0 64 40"><path d="M5 36 9 11l14 12L32 5l9 18 14-12 4 25Z" fill="#0b0f0d" stroke="#76d19d" stroke-width="3" stroke-linejoin="round"/><path d="M8 36h48" stroke="#76d19d" stroke-width="3"/></symbol></svg>
 <div id="app">
 <header class="hdr"><div class="hl"><img class="lg" src="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2048%2048%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%235ec27f%27%20stroke-width%3D%273%27%20stroke-linecap%3D%27round%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2717%27/%3E%3Cpath%20d%3D%27M24%202v10M24%2036v10M2%2024h10M36%2024h10%27/%3E%3C/g%3E%3Cpath%20d%3D%27M15%2020l9-4%209%204v9l-9%204-9-4z%27%20fill%3D%27%230f1612%27%20stroke%3D%27%238fe0aa%27%20stroke-width%3D%271.6%27%20stroke-linejoin%3D%27round%27/%3E%3Cpath%20d%3D%27M15%2020l9%204%209-4M24%2024v9%27%20stroke%3D%27%238fe0aa%27%20stroke-width%3D%271.4%27%20fill%3D%27none%27/%3E%3C/svg%3E" alt=""><b class="ttl">Case <span>Hunter</span></b><div class="stt"><span class="dot" id="statusDot"></span><span id="connection">Демо-режим · Twitch не подключён</span></div></div>
-<nav class="side-nav hn"><a class="active" data-v="main"><svg class="ic " viewBox="0 0 24 24"><path d="M4 18 3 7l5 4 4-7 4 7 5-4-1 11z" stroke-linejoin="round"/><path d="M5 21h14"/></svg>Розыгрыши</a><a data-v="about"><svg class="ic " viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v9h14v-9M12 8v13M12 8c-2-4-6-3-5 0M12 8c2-4 6-3 5 0"/></svg>Партнёрка</a><a data-v="settings" data-g="settings,history"><svg class="ic " viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>Настройки</a><button id="fsBtn" title="На весь экран (F)"><svg class="ic " viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/><path d="M9 12h6M12 9v6"/></svg></button></nav></header>
+<nav class="side-nav hn"><a class="active" data-v="main"><svg class="ic " viewBox="0 0 24 24"><path d="M4 18 3 7l5 4 4-7 4 7 5-4-1 11z" stroke-linejoin="round"/><path d="M5 21h14"/></svg>Розыгрыши</a><a data-v="about"><svg class="ic " viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M5 12v9h14v-9M12 8v13M12 8c-2-4-6-3-5 0M12 8c2-4 6-3 5 0"/></svg>Партнёрка</a><a data-v="auc"><svg class="ic " viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v10M9.500 9.500h4a1.500 1.500 0 0 1 0 3h-3a1.500 1.500 0 0 0 0 3H15"/></svg>Аук за баллы</a><a data-v="settings" data-g="settings,history"><svg class="ic " viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2"/></svg>Настройки</a><button id="fsBtn" title="На весь экран (F)"><svg class="ic " viewBox="0 0 24 24"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/><path d="M9 12h6M12 9v6"/></svg></button></nav></header>
 <main class="content">
 <div class="hero"><img id="logoImg" alt="" hidden></div>
 <section class="view" id="v-main">
@@ -983,7 +983,7 @@ body::after{background:linear-gradient(115deg,transparent 0 22%,#4ecb8412 22% 34
 <div class="pn recent"><div class="ph2 lnk" onclick="show('people')" title="Список участников"><svg class="ic " viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-4 3-6 6.5-6s6.5 2 6.5 6M16 5a3.5 3.5 0 0 1 0 7M18 14c2 .8 3.5 2.6 3.5 6"/></svg><span>Охотники</span><span class="onl"><i class="dot"></i>Онлайн: <b id="count">0</b></span></div><div id="avatars" hidden></div><div id="participants"></div></div>
 </div>
 </section>
-<section class="view card" id="v-people" hidden><div class="subtabs"><button data-go="people">Участники</button><button data-go="blacklist">Чёрный список</button></div><h2>Участники</h2><div class="row"><input id="addName" placeholder="ник участника" autocomplete="off"><button class="primary" id="addBtn">Добавить</button><button id="clearBtn">Очистить</button></div><textarea id="impTxt" rows="2" placeholder="Импорт: вставь ники списком или через запятую (можно из CSV)"></textarea><button id="impBtn">Импортировать</button><button id="testBtn">🧪 Тест-зрители</button><div id="plist" class="recent" style="margin-top:12px"></div></section><section class="view card" id="v-blacklist" hidden><div class="subtabs"><button data-go="people">Участники</button><button data-go="blacklist">Чёрный список</button></div><h2>🚫 Чёрный список <span class="pill off" id="blkN">0</span></h2><p class="hint">Люди из этого списка не попадают в розыгрыш: их сообщения не засчитываются, а если они уже в списке участников — убираются. Если известен Twitch ID человека (он писал в чат или был победителем), смена ника не поможет. Шаблоны вроде <b>bot*</b> задаются в «Настройках».</p><div class="row"><input id="blkName" placeholder="ник" autocomplete="off"><input id="blkWhy" placeholder="причина (необязательно)" autocomplete="off"><button class="primary" id="blkAdd">Добавить</button></div><div class="hint" id="blkMsg" style="margin:6px 0;min-height:19px"></div><textarea id="blkImp" rows="2" placeholder="Импорт: вставь ники списком или через запятую"></textarea><div class="row"><button id="blkImpBtn">Импортировать</button><button id="blkExp">⬇ Экспорт .txt</button><button id="blkClear">Очистить</button></div><div id="blkList" class="recent" style="margin-top:12px"></div></section><section class="view card" id="v-settings" hidden><div class="subtabs"><button data-go="settings">Настройки</button><button data-go="history">История и статистика</button></div><div class="set"><h2>Настройки</h2><div class="field"><label for="channel">КАНАЛ TWITCH</label><div class="row"><input id="channel" placeholder="например, casehunter" autocomplete="off"><button class="primary" id="connectBtn">Подключить</button></div></div><div class="field"><label for="prize">ПРИЗ</label><input id="prize" placeholder="что разыгрываем"></div><div class="field"><label for="exclude">ИСКЛЮЧИТЬ НИКИ (ЧЕРЕЗ ЗАПЯТУЮ)</label><input id="exclude" placeholder="боты, модераторы…"></div><div class="field"><label for="minMsg">МИНИМУМ СООБЩЕНИЙ ДЛЯ ДОПУСКА</label><input id="minMsg" type="number" min="1" max="50" value="1"></div><div class="field"><label for="confirmSec">ПОДТВЕРЖДЕНИЕ ПОБЕДИТЕЛЯ, СЕК (0 — ВЫКЛ)</label><input id="confirmSec" type="number" min="0" max="300" value="60"></div><div class="field chk"><label><input type="checkbox" id="onlySub"> Только подписчики</label><label><input type="checkbox" id="noMod"> Исключить модераторов</label><label><input type="checkbox" id="subX2"> Подписчикам двойной шанс</label><label><input type="checkbox" id="repWin" checked> Выпавшие (и реролленные) могут выиграть снова</label></div><div class="field"><label>ЛОГОТИП</label><div class="row"><input type="file" id="logoFile" accept="image/*"><button id="logoClear">Сбросить</button></div></div><div class="field"><label for="roundName">НАЗВАНИЕ РОЗЫГРЫША</label><input id="roundName" autocomplete="off"></div><div class="field"><label for="prizeList">ПРИЗЫ ПО МЕСТАМ (ЧЕРЕЗ ;)</label><input id="prizeList" placeholder="1000 ; 500 ; 100" autocomplete="off"></div><div class="field"><label for="spamSec">АНТИСПАМ: СЕК МЕЖДУ СООБЩЕНИЯМИ ОДНОГО ЧЕЛОВЕКА (0 — ВЫКЛ)</label><input id="spamSec" type="number" min="0" max="60" value="2"></div><div class="field"><label for="badPat">ЧЁРНЫЙ СПИСОК ПО ШАБЛОНУ НИКОВ</label><input id="badPat" placeholder="bot*, *_viewer, user12??" autocomplete="off"></div><div class="field chk"><label><input type="checkbox" id="repBlock" checked> Не считать повторы одной и той же фразы</label></div><p class="hint">Один человек регистрируется в розыгрыше один раз: учитывается его ID в Twitch, смена ника не поможет. В шаблоне * заменяет любое число символов, ? — один символ.</p><div class="field chk"><label><input type="checkbox" id="afkOn"> Не учитывать АФК: кто не писал в чат дольше N минут, не участвует в прокачке</label></div><div class="field"><label for="afkMin">АФК, МИНУТ БЕЗ СООБЩЕНИЙ В ЧАТЕ</label><input id="afkMin" type="number" min="1" max="240" value="5"></div><p class="hint">Работает при подключении к чату Twitch. Считается время последнего сообщения человека в чате (не только ключевого слова). Кто снова написал — сразу возвращается в пул.</p><div class="field"><label for="minAge">МИНИМАЛЬНЫЙ ВОЗРАСТ АККАУНТА, ДНИ (0 — ВЫКЛ, НУЖЕН ВХОД)</label><input id="minAge" type="number" min="0" max="3650" value="0"></div><div class="field"><label for="discordUrl">DISCORD WEBHOOK (ИТОГИ РОЗЫГРЫША)</label><input id="discordUrl" placeholder="https://discord.com/api/webhooks/…" autocomplete="off"></div><div class="field"><label>РЕЗЕРВНАЯ КОПИЯ</label><div class="row"><button id="bkExp">⬇ Экспорт</button><button id="bkImpBtn">⬆ Импорт</button><input type="file" id="bkImp" accept=".json" hidden></div></div><div class="field"><label for="clientId">TWITCH CLIENT ID</label><div class="row"><input id="clientId" placeholder="вставь Client ID" autocomplete="off"><button class="primary" id="twLogin">Войти</button><button id="twOut">Выйти</button></div><p class="hint" id="twState">Вход не выполнен — чат читается анонимно.</p><p class="hint">В приложении на dev.twitch.tv в «OAuth Redirect URLs» должен быть ровно этот адрес: <b id="redirShow"></b></p></div><div class="field chk"><label><input type="checkbox" id="botSay" checked> Бот пишет в чат (старт, победитель)</label><label><input type="checkbox" id="onlyFol"> Только фолловеры (нужны права стримера или модератора)</label></div><div class="field"><label>🤖 СООБЩЕНИЯ БОТА В ЧАТ TWITCH</label><p class="hint">Переменные: {winner} — ник победителя (с @), {nick} — ник без @, {login} — юзернейм, {prize} — приз (например, прокачка), {how} — как участвовать, {keyword} — слово, {min} — минут, {sec} — секунд на ответ, {type} — колесо/рулетка. Пустое поле — бот это не пишет. Пишет от имени аккаунта, под которым ты вошёл через Twitch.</p></div>
+<section class="view card" id="v-people" hidden><div class="subtabs"><button data-go="people">Участники</button><button data-go="blacklist">Чёрный список</button></div><h2>Участники</h2><div class="row"><input id="addName" placeholder="ник участника" autocomplete="off"><button class="primary" id="addBtn">Добавить</button><button id="clearBtn">Очистить</button></div><textarea id="impTxt" rows="2" placeholder="Импорт: вставь ники списком или через запятую (можно из CSV)"></textarea><button id="impBtn">Импортировать</button><button id="testBtn">🧪 Тест-зрители</button><div id="plist" class="recent" style="margin-top:12px"></div></section><section class="view card" id="v-blacklist" hidden><div class="subtabs"><button data-go="people">Участники</button><button data-go="blacklist">Чёрный список</button></div><h2>🚫 Чёрный список <span class="pill off" id="blkN">0</span></h2><p class="hint">Люди из этого списка не попадают в розыгрыш: их сообщения не засчитываются, а если они уже в списке участников — убираются. Если известен Twitch ID человека (он писал в чат или был победителем), смена ника не поможет. Шаблоны вроде <b>bot*</b> задаются в «Настройках».</p><div class="row"><input id="blkName" placeholder="ник" autocomplete="off"><input id="blkWhy" placeholder="причина (необязательно)" autocomplete="off"><button class="primary" id="blkAdd">Добавить</button></div><div class="hint" id="blkMsg" style="margin:6px 0;min-height:19px"></div><textarea id="blkImp" rows="2" placeholder="Импорт: вставь ники списком или через запятую"></textarea><div class="row"><button id="blkImpBtn">Импортировать</button><button id="blkExp">⬇ Экспорт .txt</button><button id="blkClear">Очистить</button></div><div id="blkList" class="recent" style="margin-top:12px"></div></section><section class="view card" id="v-settings" hidden><div class="subtabs"><button data-go="settings">Настройки</button><button data-go="history">История и статистика</button></div><div class="set"><h2>Настройки</h2><div class="field"><label for="channel">КАНАЛ TWITCH</label><div class="row"><input id="channel" placeholder="например, casehunter" autocomplete="off"><button class="primary" id="connectBtn">Подключить</button></div></div><div class="field"><label for="prize">ПРИЗ</label><input id="prize" placeholder="что разыгрываем"></div><div class="field"><label for="exclude">ИСКЛЮЧИТЬ НИКИ (ЧЕРЕЗ ЗАПЯТУЮ)</label><input id="exclude" placeholder="боты, модераторы…"></div><div class="field"><label for="minMsg">МИНИМУМ СООБЩЕНИЙ ДЛЯ ДОПУСКА</label><input id="minMsg" type="number" min="1" max="50" value="1"></div><div class="field"><label for="confirmSec">ПОДТВЕРЖДЕНИЕ ПОБЕДИТЕЛЯ, СЕК (0 — ВЫКЛ)</label><input id="confirmSec" type="number" min="0" max="300" value="60"></div><div class="field chk"><label><input type="checkbox" id="onlySub"> Только подписчики</label><label><input type="checkbox" id="noMod"> Исключить модераторов</label><label><input type="checkbox" id="subX2"> Подписчикам двойной шанс</label><label><input type="checkbox" id="repWin" checked> Выпавшие (и реролленные) могут выиграть снова</label><label><input type="checkbox" id="alwaysAdd" checked> Всегда добавлять писавших в чат: даже когда таймер не идёт и во время розыгрыша (режимы «слово» и «любое сообщение»)</label></div><div class="field"><label>ЛОГОТИП</label><div class="row"><input type="file" id="logoFile" accept="image/*"><button id="logoClear">Сбросить</button></div></div><div class="field"><label for="roundName">НАЗВАНИЕ РОЗЫГРЫША</label><input id="roundName" autocomplete="off"></div><div class="field"><label for="prizeList">ПРИЗЫ ПО МЕСТАМ (ЧЕРЕЗ ;)</label><input id="prizeList" placeholder="1000 ; 500 ; 100" autocomplete="off"></div><div class="field"><label for="spamSec">АНТИСПАМ: СЕК МЕЖДУ СООБЩЕНИЯМИ ОДНОГО ЧЕЛОВЕКА (0 — ВЫКЛ)</label><input id="spamSec" type="number" min="0" max="60" value="2"></div><div class="field"><label for="badPat">ЧЁРНЫЙ СПИСОК ПО ШАБЛОНУ НИКОВ</label><input id="badPat" placeholder="bot*, *_viewer, user12??" autocomplete="off"></div><div class="field chk"><label><input type="checkbox" id="repBlock" checked> Не считать повторы одной и той же фразы</label></div><p class="hint">Один человек регистрируется в розыгрыше один раз: учитывается его ID в Twitch, смена ника не поможет. В шаблоне * заменяет любое число символов, ? — один символ.</p><div class="field chk"><label><input type="checkbox" id="afkOn"> Не учитывать АФК: кто не писал в чат дольше N минут, не участвует в прокачке</label></div><div class="field"><label for="afkMin">АФК, МИНУТ БЕЗ СООБЩЕНИЙ В ЧАТЕ</label><input id="afkMin" type="number" min="1" max="240" value="5"></div><p class="hint">Работает при подключении к чату Twitch. Считается время последнего сообщения человека в чате (не только ключевого слова). Кто снова написал — сразу возвращается в пул.</p><div class="field"><label for="minAge">МИНИМАЛЬНЫЙ ВОЗРАСТ АККАУНТА, ДНИ (0 — ВЫКЛ, НУЖЕН ВХОД)</label><input id="minAge" type="number" min="0" max="3650" value="0"></div><div class="field"><label for="discordUrl">DISCORD WEBHOOK (ИТОГИ РОЗЫГРЫША)</label><input id="discordUrl" placeholder="https://discord.com/api/webhooks/…" autocomplete="off"></div><div class="field"><label>РЕЗЕРВНАЯ КОПИЯ</label><div class="row"><button id="bkExp">⬇ Экспорт</button><button id="bkImpBtn">⬆ Импорт</button><input type="file" id="bkImp" accept=".json" hidden></div></div><div class="field"><label for="clientId">TWITCH CLIENT ID</label><div class="row"><input id="clientId" placeholder="вставь Client ID" autocomplete="off"><button class="primary" id="twLogin">Войти</button><button id="twOut">Выйти</button></div><p class="hint" id="twState">Вход не выполнен — чат читается анонимно.</p><p class="hint">В приложении на dev.twitch.tv в «OAuth Redirect URLs» должен быть ровно этот адрес: <b id="redirShow"></b></p></div><div class="field chk"><label><input type="checkbox" id="botSay" checked> Бот пишет в чат (старт, победитель)</label><label><input type="checkbox" id="onlyFol"> Только фолловеры (нужны права стримера или модератора)</label></div><div class="field"><label>🤖 СООБЩЕНИЯ БОТА В ЧАТ TWITCH</label><p class="hint">Переменные: {winner} — ник победителя (с @), {nick} — ник без @, {login} — юзернейм, {prize} — приз (например, прокачка), {how} — как участвовать, {keyword} — слово, {min} — минут, {sec} — секунд на ответ, {type} — колесо/рулетка. Пустое поле — бот это не пишет. Пишет от имени аккаунта, под которым ты вошёл через Twitch.</p></div>
 <div class="field chk"><label><input type="checkbox" id="atTag" checked> Упоминать победителя через @</label></div>
 <div class="field"><label>СТАРТ РОЗЫГРЫША</label><input id="msgStart" value="🎁 Розыгрыш {prize} начался! {how}. Время: {min} мин. Удачи всем!"></div>
 <div class="field"><label>ВРЕМЯ ВЫШЛО</label><input id="msgEnd" value="⏰ Приём участников закончен! Сейчас выберем победителя..."></div>
@@ -994,7 +994,19 @@ body::after{background:linear-gradient(115deg,transparent 0 22%,#4ecb8412 22% 34
 <div class="field"><button id="botTest">Отправить тест в чат</button></div>
 <div class="field chk"><label><input type="checkbox" id="snd" checked> Звуки и конфетти</label></div><div class="field"><label>ОТТЕНОК ИНТЕРФЕЙСА</label><input id="hue" type="range" min="0" max="360" value="0"></div><div class="field"><label>ПРЕСЕТЫ НАСТРОЕК</label><div class="row"><select id="preset"></select><button id="pLoad">Загрузить</button><button id="pDel">✕</button></div><div class="row" style="margin-top:6px"><input id="pName" placeholder="название пресета"><button id="pSave" class="primary">Сохранить</button></div></div><p class="hint">Команды в чате для стримера и модераторов: <b>!старт</b> и <b>!стоп</b>. Горячая клавиша: F — полный экран. Победитель выбирается только кнопкой «Выбрать победителя». В оверлее наведи мышь на блок (в OBS — «Взаимодействовать»), чтобы увидеть кнопки «Рерол» и «Деп/Вывод».</p><p class="hint">Оверлей для OBS: добавь источник «Браузер» с адресом сайта и <b>?overlay</b> в конце. Он показывает таймер и победителей, но работает только если панель открыта в том же браузере (например, как Custom Browser Dock в OBS). Фильтры подписчиков и модераторов работают только с живым Twitch-чатом.</p><p class="hint">Чат читается анонимно, без авторизации. Участники попадают в список, пока идёт таймер. Стример и популярные боты исключены автоматически. Повторное нажатие «Выбрать победителя» выбирает следующего. Если включена опция «Выпавшие (и реролленные) могут выиграть снова», прошлые победители и реролленные остаются в пуле с теми же шансами, что и остальные; если выключена — не повторяются. В режимах «Кто быстрее» и «Угадай число» победитель определяется не случайно, поэтому там реролл пропускает человека. Внутри одного розыгрыша с несколькими победителями человек не выпадает дважды.</p></div></section>
 <section class="view card" id="v-history" hidden><div class="subtabs"><button data-go="settings">Настройки</button><button data-go="history">История и статистика</button></div><div class="stats"><div class="stat"><small>УЧАСТНИКОВ</small><b id="statPeople">0</b></div><div class="stat"><small>СООБЩЕНИЙ</small><b id="statMessages">0</b></div><div class="stat"><small>ПОБЕДИТЕЛЕЙ</small><b id="statWinners">0</b></div></div><div class="stats" id="stats2"></div><div class="row" style="margin-bottom:16px"><button id="stReset">↺ Сбросить счётчики</button></div><div class="ph">История победителей <button id="exportBtn" style="margin-left:auto">⬇ CSV</button></div><div id="totals" class="hint"></div><div id="statsX" class="hint"></div><div class="history" id="history">Победителей пока нет</div></section>
-<section class="view card" id="v-about" hidden><h2>О боте</h2><p class="hint">Case Hunter Giveaway — панель розыгрышей для Twitch. Данные хранятся в браузере (localStorage). Победитель выбирается случайно (crypto) среди уникальных участников.</p></section>
+<section class="view card" id="v-auc" hidden><h2>🪙 Аук на прокачку за баллы</h2>
+<p class="hint">Создай на Twitch награду за баллы канала с названием «Аук на прокачку за баллы» и любой ценой (в настройках награды сними лимит покупок, чтобы можно было покупать несколько раз). Каждая покупка добавляет зрителю столько баллов, сколько стоит награда. Шанс победы = его баллы ÷ все баллы. Покупать можно сколько угодно раз: чем больше баллов, тем выше шанс. Нужен вход через Twitch под аккаунтом стримера (награды за баллы есть только у Аффилиатов и Партнёров).</p>
+<div class="stats"><div class="stat"><small>УЧАСТНИКОВ</small><b id="aucN">0</b></div><div class="stat"><small>ВСЕГО БАЛЛОВ</small><b id="aucTot">0</b></div><div class="stat"><small>СВЯЗЬ С TWITCH</small><b id="aucSt">Не подключено</b></div></div>
+<div class="arow"><button class="primary" id="aucConn">Подключить баллы Twitch</button><button id="aucOpenBtn">⏸ Приём ставок: ОТКРЫТ</button><button class="primary" id="aucPickBtn">🎯 Выбрать победителя</button><button id="aucReset">Сбросить аук</button></div>
+<div class="hint" id="aucMsg" style="min-height:19px"></div>
+<div class="field"><label for="aucTitle">НАЗВАНИЕ НАГРАДЫ НА TWITCH (ЗАСЧИТЫВАЮТСЯ ВСЕ НАГРАДЫ, В НАЗВАНИИ КОТОРЫХ ЕСТЬ ЭТОТ ТЕКСТ)</label><input id="aucTitle" autocomplete="off"></div>
+<div class="field"><label for="aucWinN">СКОЛЬКО ПОБЕДИТЕЛЕЙ</label><input id="aucWinN" type="number" min="1" max="20" value="1"></div>
+<div class="field chk"><label><input type="checkbox" id="aucTake" checked> Списывать баллы победителя после победы (при реролле возвращаются)</label><label><input type="checkbox" id="aucSay"> Бот пишет в чат Twitch, когда ставка принята</label></div>
+<div class="ph">Ручное добавление и тест</div>
+<div class="arow"><input id="aucName" placeholder="ник" autocomplete="off"><input id="aucPts" type="number" min="1" placeholder="баллы"><button id="aucAdd">Добавить баллы</button><button id="aucTest">🧪 Тест-ставка</button></div>
+<div class="ph">Ставки</div><div id="aucList" class="recent"></div>
+<div class="ph" style="margin-top:16px">Последние покупки</div><div id="aucLog"></div>
+<p class="hint" style="margin-top:12px">Победитель выбирается тем же окном, что и в обычном розыгрыше (кейс или колесо, как выбрано на главной), с подтверждением, реролом и записью деп/вывод. Выбор случайный (crypto) с весом по баллам. Перед первым подключением нажми в «Настройках» «Выйти» и «Войти»: добавилось право читать баллы канала.</p></section><section class="view card" id="v-about" hidden><h2>О боте</h2><p class="hint">Case Hunter Giveaway — панель розыгрышей для Twitch. Данные хранятся в браузере (localStorage). Победитель выбирается случайно (crypto) среди уникальных участников.</p></section>
 </main>
 <footer class="ftr"><div class="fl"><img class="lg" src="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2048%2048%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%235ec27f%27%20stroke-width%3D%273%27%20stroke-linecap%3D%27round%27%3E%3Ccircle%20cx%3D%2724%27%20cy%3D%2724%27%20r%3D%2717%27/%3E%3Cpath%20d%3D%27M24%202v10M24%2036v10M2%2024h10M36%2024h10%27/%3E%3C/g%3E%3Cpath%20d%3D%27M15%2020l9-4%209%204v9l-9%204-9-4z%27%20fill%3D%27%230f1612%27%20stroke%3D%27%238fe0aa%27%20stroke-width%3D%271.6%27%20stroke-linejoin%3D%27round%27/%3E%3Cpath%20d%3D%27M15%2020l9%204%209-4M24%2024v9%27%20stroke%3D%27%238fe0aa%27%20stroke-width%3D%271.4%27%20fill%3D%27none%27/%3E%3C/svg%3E" alt=""><b class="ttl">Case <span>Hunter</span></b><span class="fs">•</span><span class="fm">Выследи кейс. Забери добычу.</span></div>
 <div class="fc"><a class="chip" href="https://t.me/Casehunter1999" target="_blank" rel="noopener" title="Telegram — t.me/Casehunter1999"><svg class="ic " viewBox="0 0 24 24"><path d="M21 4 3 11l6 2 2 6 3-4 5 4z" stroke-linejoin="round"/></svg><span><small>Telegram</small><b>t.me/Casehunter1999</b></span></a><a class="chip" href="https://www.twitch.tv/case_hunterr" target="_blank" rel="noopener" title="Twitch — Case Hunterr"><svg class="ic " viewBox="0 0 24 24"><path d="M5 3h15v11l-4 4h-3l-3 3v-3H5zM11 8v4M15 8v4"/></svg><span><small>Twitch</small><b>Case Hunterr</b></span></a><a class="chip" href="https://www.youtube.com/@CaseHunterr" target="_blank" rel="noopener" title="YouTube — Case Hunterr"><svg class="ic " viewBox="0 0 24 24"><rect x="2.5" y="5.5" width="19" height="13" rx="4"/><path d="m10 9.5 5 2.5-5 2.5z" stroke-linejoin="round"/></svg><span><small>YouTube</small><b>Case Hunterr</b></span></a></div>
@@ -1052,7 +1064,7 @@ upd();setInterval(upd,400)}
 </script>
 <script>
 if(window.OV)throw 0;
-const KEY='casehunter.giveaway.v1',IDS=['keyword','duration','channel','prize','exclude','mode','minMsg','confirmSec','onlySub','noMod','subX2','snd','hue','target','clientId','botSay','onlyFol','spamSec','badPat','repBlock','minAge','discordUrl','roundName','prizeList','repWin','afkOn','afkMin','atTag','msgStart','msgEnd','msgSpin','msgWin','msgDone','msgFail'];
+const KEY='casehunter.giveaway.v1',IDS=['keyword','duration','channel','prize','exclude','mode','minMsg','confirmSec','onlySub','noMod','subX2','snd','hue','target','clientId','botSay','onlyFol','spamSec','badPat','repBlock','minAge','discordUrl','roundName','prizeList','repWin','alwaysAdd','afkOn','afkMin','atTag','msgStart','msgEnd','msgSpin','msgWin','msgDone','msgFail'];
 const BOTS=['nightbot','streamelements','streamlabs','moobot','fossabot','wizebot'];
 const samples=['pixel_fox','m1racle','nekto_live','vanya_cs','darkwolf','sugarbyte','k0smos','frosty'];
 const ST0={runs:0,pumps:0,rerolls:0,confirmed:0,timeouts:0,keeps:0,blocked:0,blkHits:0};
@@ -1086,7 +1098,7 @@ function emoSpan(text,em,box){const cp=Array.from(text),at=[];
  at.sort((x,y)=>x.a-y.a);let p=0;
  at.forEach(x=>{if(x.a<p||x.b>=cp.length)return;if(x.a>p)box.append(cp.slice(p,x.a).join(''));const im=document.createElement('img');im.className='emo';im.alt=cp.slice(x.a,x.b+1).join('');im.src='https://static-cdn.jtvnw.net/emoticons/v2/'+encodeURIComponent(x.id)+'/default/dark/1.0';box.append(im);p=x.b+1});
  if(p<cp.length)box.append(cp.slice(p).join(''))}
-function chatSync(){const S=new Set(poolNow().map(p=>String(p.login||p.name).toLowerCase()));for(const d of $('chat').children){const l=d.dataset.l;if(!l)continue;const on=S.has(l),t=d.querySelector('.ptag');
+function chatSync(){const S=new Set(poolNow(1).map(p=>String(p.login||p.name).toLowerCase()));for(const d of $('chat').children){const l=d.dataset.l;if(!l)continue;const on=S.has(l),t=d.querySelector('.ptag');
  if(on&&!t){const g=document.createElement('span');g.className='ptag';g.textContent='участвует';d.querySelector('b').before(g,' ')}
  else if(!on&&t){const n=t.nextSibling;if(n&&n.nodeType===3)n.remove();t.remove()}}}
 function chatFlush(){chatT=0;const c=$('chat');if(!chatQ.length)return;if(chatQ.length>150)chatQ.splice(0,chatQ.length-150);const f=document.createDocumentFragment();chatQ.splice(0).forEach(d=>f.append(d));c.append(f);while(c.children.length>200)c.firstChild.remove();chatSync();if(chatStick)c.scrollTop=c.scrollHeight;else $('chatNew').hidden=false}
@@ -1124,6 +1136,7 @@ function addPerson(name,quiet,fl){name=name.trim().replace(/^@/,'');if(!name)ret
  if(people.some(p=>p.name.toLowerCase()===name.toLowerCase()||(fl&&fl.uid&&p.uid===fl.uid))){if(!quiet)addMessage('СИСТЕМА',name+' уже участвует');return}
  people.push({name,time:hhmm(),ts:Date.now(),sub:!!(fl&&fl.sub),g:fl&&fl.g!=null?fl.g:null,login:(fl&&fl.login)||name.toLowerCase(),uid:(fl&&fl.uid)||null});fetchPics();quiet?renderSoon():render();if(!quiet)addMessage('СИСТЕМА',name+' добавлен в список участников')}
 let cnt={},said={},seenAt={};
+const addOn=()=>tick||($('alwaysAdd').checked&&['word','any'].includes($('mode').value));
 function onChat(user,text,live,login,fl){
  fl=fl||{};if(pending&&(user.toLowerCase()===pending.p.name.toLowerCase()||login===pending.p.name.toLowerCase())){pending.ok=true;pending.at=pending.at||Date.now()}winMsg(user,login,text);if(live&&login){seenAt[login]=Date.now();msgsN[login]=(msgsN[login]||0)+1;lastBy[login]={m:text.slice(0,200),t:Date.now()};logPush(curCh||'?',login,user,text,Date.now())}
  messages++;$('statMessages').textContent=messages;addMessage(user,text,fl,login);
@@ -1132,8 +1145,8 @@ function onChat(user,text,live,login,fl){
  const kw=$('keyword').value.trim().toLowerCase(),md=$('mode').value,any=md==='any',mn=text.match(/-?\d+/),hit=any||(md==='guess'?!!mn:(kw&&text.toLowerCase().includes(kw)));fl.g=mn?+mn[0]:null;fl.login=login;
  if(!live){if(hit)addPerson(user,any,fl);return saveSoon()}
  const ex=[...BOTS,$('channel').value.trim().replace(/^#/,'').toLowerCase(),...$('exclude').value.toLowerCase().split(/[\s,;]+/).map(s=>s.replace(/^@/,''))].filter(Boolean);
- if(tick&&hit&&!ex.includes(login)&&isBlk(login,fl.uid,user)){ST.blkHits++;return saveSoon()}
- if(tick&&!ex.includes(login)&&!($('onlySub').checked&&!fl.sub)&&!($('noMod').checked&&fl.mod)&&clean(login,user,text)){
+ if(addOn()&&hit&&!ex.includes(login)&&isBlk(login,fl.uid,user)){ST.blkHits++;return saveSoon()}
+ if(addOn()&&!ex.includes(login)&&!($('onlySub').checked&&!fl.sub)&&!($('noMod').checked&&fl.mod)&&clean(login,user,text)){
   cnt[login]=(cnt[login]||0)+1;if(hit)said[login]=1;
   if(said[login]&&cnt[login]>=(+$('minMsg').value||1)){if(tw&&($('onlyFol').checked||+$('minAge').value>0))gate(fl,login).then(ok=>ok&&addPerson(user,true,fl));else addPerson(user,true,fl)}}
  saveSoon();
@@ -1189,8 +1202,8 @@ function expUI(on){$('keepBtn').hidden=!on;$('mKeep').hidden=!on}
 function closeWin(){$('modal').hidden=true;clearInterval(prT)}
 function openPicker(){if(busy)return;if(!poolNow().length){$('winnerTitle').textContent=people.length?(people.some(isAfk)?'Все участники в АФК':'Новых участников нет'):'Нет участников';$('winnerName').textContent='';$('winnerSub').textContent='Добавь участников или нажми «Перезагрузить»';return}spinMode=window.PICKMODE||'roulette';clearInterval(tick);tick=null;seconds=dur()*60;updateClock();save();runPick('instant')}
 let lastPick=null;
-async function proof(pool,w){let hash='—';try{const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(pool.map(p=>p.name).sort().join('\n')));hash=[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}catch(e){}
- const m=$('mode').value;return{n:pool.length,idx:pool.indexOf(w)+1,hash,t:new Date().toLocaleString('ru-RU'),how:m==='first'?'побеждает первый написавший':m==='guess'?'побеждает ближайшее к загаданному число':'случайный выбор, crypto.getRandomValues'}}
+async function proof(pool,w){let hash='—';try{const b=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(pool.map(p=>p.name+(p.w?':'+p.w:'')).sort().join('\n')));hash=[...new Uint8Array(b)].map(x=>x.toString(16).padStart(2,'0')).join('')}catch(e){}
+ const m=$('mode').value;return{n:pool.length,idx:pool.indexOf(w)+1,hash,t:new Date().toLocaleString('ru-RU'),how:window.AUC_RUN?'аук за баллы: случайный выбор, шанс пропорционален баллам (crypto.getRandomValues)':m==='first'?'побеждает первый написавший':m==='guess'?'побеждает ближайшее к загаданному число':'случайный выбор, crypto.getRandomValues'}}
 function renderWM(){const b=$('wMsgs'),l=curW&&WM[curW.name.toLowerCase()]||[];$('wMsgsN').textContent=l.length;b.innerHTML='';if(!l.length){b.textContent='Ожидание сообщений от победителя…';return}l.slice(-30).forEach(x=>{const d=document.createElement('div');d.textContent=new Date(x.t).toLocaleTimeString('ru-RU')+'  '+x.m;b.append(d)});b.scrollTop=b.scrollHeight}
 function renderHist(e){const prev=history.filter(w=>w!==e&&w.name.toLowerCase()===e.name.toLowerCase()),b=$('wHist');b.innerHTML='';const d=document.createElement('div');d.className='wfirst';
  const lg=LOG.filter(l=>l.name.toLowerCase()===e.name.toLowerCase()&&l.id!==e.id);if(lg.length){d.innerHTML='<b>Прошлые выпадения:</b><br>'+lg.map(l=>dropText(l).replace(/</g,'&lt;')).join('<br>')}else if(!prev.length)d.innerHTML='<b>✨ Первая победа!</b><br>Это первая победа пользователя в розыгрышах';else d.textContent='Прошлые победы: '+prev.map(w=>w.time+(w.prize?' ('+w.prize+')':'')).join('; ');b.append(d)}
@@ -1339,7 +1352,7 @@ async function runPick(mode,cn){
  if(busy)return;busy=true;const n=cn||Math.max(1,+$('winCount').value||1),got=[],prize=$('prize').value.trim(),sec=+$('confirmSec').value||0;
  while(got.length<n){
   const taken=new Set(got.map(x=>x.name.toLowerCase())),pool=poolNow().filter(p=>!taken.has(p.name.toLowerCase()));if(!pool.length)break;
-  const w=draw(pool),e={id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),name:w.name,login:w.login,uid:w.uid,round:$('roundName').value.trim(),prize:(PL()[got.length])||prize,time:new Date().toLocaleString('ru-RU',{dateStyle:'short',timeStyle:'short'}),dep:0,out:0,proof:await proof(pool,w)};
+  const w=draw(pool),e={id:Date.now().toString(36)+Math.random().toString(36).slice(2,6),name:w.name,login:w.login,uid:w.uid,round:window.AUC_RUN?'Аук за баллы':$('roundName').value.trim(),prize:(PL()[got.length])||prize||(window.AUC_RUN?'прокачка':''),time:new Date().toLocaleString('ru-RU',{dateStyle:'short',timeStyle:'short'}),dep:0,out:0,proof:await proof(pool,w)};
   if(spinMode!=='instant')await spin(spinMode,pool,w);
   showWin(e);
   if(sec>0){const P=pending={p:w,ok:false,act:null};let to=false;const end=Date.now()+sec*1000;setT({n:w.name,end,state:'run'});$('winnerTitle').textContent='Ждём подтверждения';$('winnerName').textContent=w.name;addMessage('Case Hunter',w.name+', напиши в чат за '+sec+' сек, чтобы подтвердить победу!');sayT('msgWin',{e});
@@ -1349,7 +1362,7 @@ async function runPick(mode,cn){
    if(act==='abort')break;if(to)ST.timeouts++;
    if(!acc){ST.rerolls++;setTm('рерол','r');declined.add(w.name.toLowerCase());logSet(e,'rr',P.reason||'причина не указана');addMessage('Case Hunter','Рерол: '+w.name+' пропущен, выбираем заново');sayT('msgFail',{e});await sleep(600);continue}if(P.ok)ST.confirmed++;else ST.keeps++;setTm(P.ok?(late?'✓ ответил (позже)':'✓ ответил'):'✓ оставлен','g')}
   else setTm('без таймера','g');
-  ST.pumps++;history.unshift(e);logSet(e,'won');banned.add(w.name.toLowerCase());got.push(e);addMessage('Case Hunter','Победитель: '+w.name);sayT('msgDone',{e});render()}
+  ST.pumps++;history.unshift(e);if(window.AUC_RUN&&window.aucTake)aucTake(e,w);logSet(e,'won');banned.add(w.name.toLowerCase());got.push(e);addMessage('Case Hunter','Победитель: '+w.name);sayT('msgDone',{e});render()}
  lastPick={mode,entries:got,t:Date.now()};
  $('winnerTitle').textContent=got.length?'Победитель выбран!':'Нет участников';$('winnerName').textContent=got.map(e=>e.name).join(', ');$('winnerSub').textContent=prize?'Приз: '+prize:'';
  const T=$('wTabs');T.innerHTML='';
@@ -1365,7 +1378,7 @@ function totals(){const s=k=>history.reduce((a,w)=>a+(+w[k]||0),0),dep=s('dep'),
  $('totals').textContent=history.length?'Общий вывод: '+rub(out)+' · Деп: '+rub(dep)+' · Итог: '+(net>0?'+':'')+rub(net)+' · Лучший вывод: '+rub(best)+' · Прокачек: '+history.length:''}
 var moneySig;function moneySync(){const sig=history.map(w=>(w.id||w.name+w.time)).join('|');if(sig===moneySig)return;moneySig=sig;const box=$('moneyList');box.innerHTML='';if(!history.length){box.innerHTML='<div class="empty">Победителей пока нет — здесь появятся деп и вывод</div>';return}history.slice(0,40).forEach(e=>box.append(moneyRow(e)))}
 function pushWin(){if(!lastPick||!lastPick.entries.length)return;try{localStorage.setItem('casehunter.win',JSON.stringify({t:Date.now(),items:lastPick.entries.map(e=>({n:e.name,d:e.dep||0,o:e.out||0,p:e.prize||''}))}))}catch(x){}}
-async function reroll(){if(pending){const r=await askReason();if(!r||!pending)return;pending.reason=r;pending.act='skip';return}if(busy||!lastPick||!lastPick.entries.length)return;const r=await askReason();if(!r||busy||!lastPick)return;const{mode,entries}=lastPick;ST.rerolls++;ST.pumps=Math.max(0,ST.pumps-entries.length);entries.forEach(e=>{logSet(e,'rr',r);const k=history.indexOf(e);if(k>=0)history.splice(k,1);banned.delete(e.name.toLowerCase());declined.add(e.name.toLowerCase())});render();runPick(mode,entries.length)}
+async function reroll(){if(pending){const r=await askReason();if(!r||!pending)return;pending.reason=r;pending.act='skip';return}if(busy||!lastPick||!lastPick.entries.length)return;const r=await askReason();if(!r||busy||!lastPick)return;const{mode,entries}=lastPick;ST.rerolls++;ST.pumps=Math.max(0,ST.pumps-entries.length);entries.forEach(e=>{if(e.aucBid&&window.aucRestore)aucRestore(e);logSet(e,'rr',r);const k=history.indexOf(e);if(k>=0)history.splice(k,1);banned.delete(e.name.toLowerCase());declined.add(e.name.toLowerCase())});render();runPick(mode,entries.length,lastPick&&lastPick.auc)}
 let ac;function beep(f,d,t){if(!$('snd').checked)return;try{ac=ac||new AudioContext();const o=ac.createOscillator(),g=ac.createGain();o.type=t||'sine';o.frequency.value=f;g.gain.value=.08;o.connect(g);g.connect(ac.destination);o.start();g.gain.exponentialRampToValueAtTime(.0001,ac.currentTime+d);o.stop(ac.currentTime+d)}catch(e){}}
 function confetti(){if(!$('snd').checked)return;const c=document.createElement('canvas');c.style.cssText='position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:99';c.width=innerWidth;c.height=innerHeight;document.body.append(c);const x=c.getContext('2d'),P=[...Array(130)].map(()=>({x:Math.random()*c.width,y:-20-Math.random()*250,v:2+Math.random()*4,s:4+Math.random()*6,h:Math.random()*360,d:Math.random()*2-1}));let f=0;(function t(){x.clearRect(0,0,c.width,c.height);P.forEach(p=>{p.y+=p.v;p.x+=p.d*2;x.fillStyle='hsl('+p.h+',80%,60%)';x.fillRect(p.x,p.y,p.s,p.s)});if(++f<220)requestAnimationFrame(t);else c.remove()})()}
 $('mX').onclick=closeWin;$('modal').addEventListener('click',e=>{if(e.target===$('modal'))closeWin()});
@@ -1432,11 +1445,11 @@ async function isFol(uid){if(!uid||!bid)return true;if(uid in FOL)return FOL[uid
  if(!r.ok){if(!folWarn){folWarn=true;addMessage('СИСТЕМА','Проверка фолловеров недоступна (нужны права стримера или модератора) — фильтр не применяется')}return true}
  const j=await r.json();FOL[uid]=!!(j.data&&j.data.length)}catch(e){FOL[uid]=true}return FOL[uid]}
 $('redirShow').textContent=redir();
-$('twLogin').onclick=()=>{const c=$('clientId').value.trim();if(!c){$('twState').textContent='Сначала вставь Client ID';return}save();location.href='https://id.twitch.tv/oauth2/authorize?client_id='+encodeURIComponent(c)+'&redirect_uri='+encodeURIComponent(redir())+'&response_type=token&scope='+encodeURIComponent('chat:read chat:edit user:write:chat moderator:read:followers moderator:read:chatters')};
+$('twLogin').onclick=()=>{const c=$('clientId').value.trim();if(!c){$('twState').textContent='Сначала вставь Client ID';return}save();location.href='https://id.twitch.tv/oauth2/authorize?client_id='+encodeURIComponent(c)+'&redirect_uri='+encodeURIComponent(redir())+'&response_type=token&scope='+encodeURIComponent('chat:read chat:edit user:write:chat moderator:read:followers moderator:read:chatters channel:read:redemptions')};
 $('twOut').onclick=()=>{try{localStorage.removeItem('casehunter.tw')}catch(e){}location.reload()};
 (async()=>{const m=location.hash.match(/access_token=([^&]+)/);if(m){try{localStorage.setItem('casehunter.tw',JSON.stringify({token:m[1],cid:$('clientId').value.trim()}))}catch(e){}window.history.replaceState(null,'',location.pathname+location.search);show('settings')}
  let s=null;try{s=JSON.parse(localStorage.getItem('casehunter.tw')||'null')}catch(e){}if(!s)return;
- try{const r=await fetch('https://id.twitch.tv/oauth2/validate',{headers:{Authorization:'OAuth '+s.token}});if(!r.ok)throw 0;const j=await r.json();tw={token:s.token,cid:j.client_id||s.cid,login:j.login,id:j.user_id,scopes:j.scopes||[]};$('twState').textContent='Вошёл как '+j.login+'. Теперь нажми «Подключить».';if(!$('channel').value)$('channel').value=j.login;fetchPics()}
+ try{const r=await fetch('https://id.twitch.tv/oauth2/validate',{headers:{Authorization:'OAuth '+s.token}});if(!r.ok)throw 0;const j=await r.json();tw={token:s.token,cid:j.client_id||s.cid,login:j.login,id:j.user_id,scopes:j.scopes||[]};$('twState').textContent='Вошёл как '+j.login+'. Теперь нажми «Подключить».';if(!$('channel').value)$('channel').value=j.login;fetchPics();if(window.aucAuto)aucAuto()}
  catch(e){tw=null;$('twState').textContent='Сессия Twitch истекла — нажми «Войти» ещё раз.'}})();
 function clean(login,user,text){
  const ln=login||'',un=user.toLowerCase(),pats=$('badPat').value.toLowerCase().split(/[\s,;]+/).filter(Boolean);
@@ -1520,7 +1533,7 @@ fin.onclick=()=>{clearInterval(tick);tick=null;seconds=0;updateClock();save();ad
 /* ---------- 2. журнал розыгрышей и статистика ---------- */
 let RR=0;const rounds=()=>J('ch_rounds',[]);
 const addRound=r=>{const a=rounds();r.rerolls=RR;RR=0;a.unshift(r);S('ch_rounds',a.slice(0,300));const w=J('ch_won',[]);r.winners.forEach(n=>{n=String(n).toLowerCase();if(!w.includes(n))w.push(n)});S('ch_won',w);renderRounds()};
-const _rp=runPick;runPick=async function(){const n0=history.length,p0=people.length,r=await _rp.apply(this,arguments);const add=history.slice(0,Math.max(0,history.length-n0));if(add.length)addRound({t:Date.now(),name:($('roundName').value||'Розыгрыш'),prize:$('prize').value||'',people:p0,winners:add.map(e=>e.name||e.user||'?').reverse(),method:window.PICKMODE==='wheel'?'Колесо удачи':'Открытие кейса'});return r};
+const _rp=runPick;runPick=async function(){const n0=history.length,p0=people.length,r=await _rp.apply(this,arguments);const add=history.slice(0,Math.max(0,history.length-n0));if(add.length)addRound({t:Date.now(),name:(window.AUC_RUN?'Аук за баллы':($('roundName').value||'Розыгрыш')),prize:$('prize').value||'',people:(window.AUC_RUN&&window.aucCount?aucCount():p0),winners:add.map(e=>e.name||e.user||'?').reverse(),method:window.PICKMODE==='wheel'?'Колесо удачи':'Открытие кейса'});return r};
 const _rr=reroll;reroll=async function(){RR++;return _rr.apply(this,arguments)};
 const _pn=poolNow;poolNow=function(){let a=_pn.apply(this,arguments);const b=$('banPrev');if(b&&b.checked){const w=J('ch_won',[]);a=a.filter(p=>!w.includes(String(p.name).toLowerCase()))}return a};
 const hv=$('v-history');hv.append(mk('<div class="ph">Завершённые розыгрыши</div><div id="rStats" class="rstats"></div><div id="rounds"></div>'));
@@ -1862,5 +1875,145 @@ function loop(now){const k=Math.min(50,now-last)/16.7;last=now;c.clearRect(0,0,W
   g.addColorStop(0,'rgba('+col+','+al+')');g.addColorStop(1,'rgba('+col+',0)');c.fillStyle=g;c.fillRect(x-p.r,p.y-p.r,p.r*2,p.r*2)}
  requestAnimationFrame(loop)}
 requestAnimationFrame(loop)})();
+</script>
+<style>
+#v-auc h2{margin:0 0 8px}
+#v-auc .arow{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0;align-items:center}
+#v-auc .arow>input{flex:1;min-width:130px}
+#v-auc .arow>select{flex:1;min-width:130px}
+#v-auc .person input{width:120px;flex:none}
+#v-auc .person .pc{min-width:70px;text-align:right;font-weight:700;color:#8fe0aa}
+#v-auc .person small{color:#8d9892}
+#v-auc .person span{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis}
+#aucLog{max-height:190px;overflow:auto;font-size:13px;line-height:1.55;color:#c9cdcb}
+#aucLog div{padding:3px 0;border-bottom:1px solid #ffffff10}
+#aucLog small{color:#7e807f;margin-right:8px}
+#aucLog .sk{color:#f0928d}
+#aucSt{font-size:15px!important;line-height:1.3;margin-top:8px!important}
+</style>
+<script>
+(function(){
+const $=id=>document.getElementById(id),KA='casehunter.auc.v1',lc=s=>String(s==null?'':s).toLowerCase(),p2=n=>String(n).padStart(2,'0');
+let AUC={bids:{},open:true,title:'Аук на прокачку за баллы',take:true,say:false,winN:1,want:false,log:[],seen:[]};
+try{const d=JSON.parse(localStorage.getItem(KA)||'null');if(d&&typeof d==='object')AUC=Object.assign(AUC,d)}catch(e){}
+if(!AUC.bids||typeof AUC.bids!=='object')AUC.bids={};if(!Array.isArray(AUC.log))AUC.log=[];if(!Array.isArray(AUC.seen))AUC.seen=[];
+let sv=null;const aucSave=()=>{clearTimeout(sv);sv=setTimeout(()=>{try{localStorage.setItem(KA,JSON.stringify(AUC))}catch(e){}},250)};
+const list=()=>Object.values(AUC.bids).filter(b=>b&&b.pts>0).sort((a,b)=>b.pts-a.pts),fmt=n=>Math.round(n).toLocaleString('ru-RU');
+const pct=(p,t)=>t>0?p/t*100:0,pcs=x=>(x<10?x.toFixed(2):x.toFixed(1))+'%';
+const hm=t=>{const d=new Date(t);return p2(d.getHours())+':'+p2(d.getMinutes())};
+function setSt(t,ok){const e=$('aucSt');e.textContent=t;e.style.color=ok===true?'#8fe0aa':ok===false?'#f87171':''}
+function note(t){$('aucMsg').textContent=t}
+
+/* ---------- отрисовка ---------- */
+function upPct(){const L=list(),T=L.reduce((a,b)=>a+b.pts,0);$('aucN').textContent=L.length;$('aucTot').textContent=fmt(T);
+ document.querySelectorAll('#aucList .person').forEach(r=>{const b=AUC.bids[r.dataset.k];if(b)r.querySelector('.pc').textContent=pcs(pct(b.pts,T))})}
+function render(){
+ const L=list(),T=L.reduce((a,b)=>a+b.pts,0);
+ $('aucN').textContent=L.length;$('aucTot').textContent=fmt(T);
+ $('aucOpenBtn').textContent=AUC.open?'⏸ Приём ставок: ОТКРЫТ':'▶ Приём ставок: ЗАКРЫТ';
+ $('aucConn').textContent=AUC.want?'Отключить баллы Twitch':'Подключить баллы Twitch';
+ const lg=$('aucLog');lg.innerHTML='';
+ AUC.log.slice(0,25).forEach(x=>{const d=document.createElement('div'),s=document.createElement('small');s.textContent=hm(x.t);d.append(s,(x.skip?'❌ ':'🪙 ')+x.n+' +'+fmt(x.c)+(x.skip?' — приём закрыт, не засчитано':' → всего '+fmt(x.tot)+(x.src==='manual'?' (вручную)':x.src==='test'?' (тест)':'')));if(x.skip)d.className='sk';lg.append(d)});
+ if(!AUC.log.length)lg.textContent='Пока пусто';
+ const box=$('aucList'),ae=document.activeElement;
+ if(box.contains(ae)&&ae.tagName==='INPUT'){upPct();return}
+ box.innerHTML='';
+ if(!L.length){const h=document.createElement('div');h.className='hint';h.textContent='Ставок пока нет — они появятся, когда зрители купят награду за баллы.';box.append(h);return}
+ L.forEach(b=>{const d=document.createElement('div'),n=document.createElement('span'),s=document.createElement('small'),pc=document.createElement('b'),i=document.createElement('input'),x=document.createElement('button'),k=document.createElement('button');
+  d.className='person';d.dataset.k=b.login;n.textContent=b.name;s.textContent='×'+(b.n||1);pc.className='pc';pc.textContent=pcs(pct(b.pts,T));
+  i.type='number';i.min='0';i.value=b.pts;i.title='Баллы (можно поправить)';
+  i.oninput=()=>{b.pts=Math.max(0,Math.round(+i.value)||0);aucSave();upPct()};i.onblur=()=>setTimeout(render,0);
+  x.textContent='✕';x.title='Убрать из аука';x.onclick=()=>{delete AUC.bids[b.login];aucSave();render()};
+  k.textContent='🚫';k.title='В чёрный список';k.onclick=()=>{try{blkAdd(b.login,b.uid,'аук')}catch(e){}delete AUC.bids[b.login];aucSave();render()};
+  d.append(av(b.name),n,s,pc,i,k,x);box.append(d)});
+}
+
+/* ---------- ставка ---------- */
+function bid(o){
+ const login=lc(o.login||o.name).replace(/^@/,''),name=String(o.name||o.login||'').trim().replace(/^@/,''),cost=Math.round(+o.cost||0);
+ if(!login||!name||!(cost>0))return false;
+ if(o.id){if(AUC.seen.includes(o.id))return false;AUC.seen.push(o.id);if(AUC.seen.length>300)AUC.seen.splice(0,100)}
+ if(isBlk(login,o.uid,name)){AUC.log.unshift({t:Date.now(),n:name+' (ЧС)',c:cost,skip:true});AUC.log=AUC.log.slice(0,60);aucSave();render();return false}
+ const b=AUC.bids[login]||(AUC.bids[login]={name,login,uid:o.uid||null,pts:0,n:0,ts:Date.now()});
+ b.name=name;if(o.uid)b.uid=o.uid;b.pts+=cost;b.n=(b.n||0)+1;b.last=Date.now();
+ AUC.log.unshift({t:Date.now(),n:name,c:cost,tot:b.pts,src:o.src||'twitch'});AUC.log=AUC.log.slice(0,60);
+ aucSave();render();
+ const T=list().reduce((a,x)=>a+x.pts,0),msg='🪙 '+name+' поставил(а) '+fmt(cost)+' баллов в ауке. Всего у него(неё): '+fmt(b.pts)+' · шанс '+pcs(pct(b.pts,T));
+ try{addMessage('Case Hunter',msg)}catch(e){}
+ if(AUC.say&&o.src==='twitch'){try{say('@'+name+' ставка принята: '+fmt(b.pts)+' баллов, шанс '+pcs(pct(b.pts,T))+' 🪙')}catch(e){}}
+ return true}
+function onRedeem(ev){
+ if(!ev||!ev.reward)return;const t=lc(ev.reward.title),need=lc(AUC.title).trim();if(!need||!t.includes(need))return;
+ const o={id:ev.id,login:ev.user_login,name:ev.user_name||ev.user_login,uid:ev.user_id,cost:+ev.reward.cost||0,src:'twitch'};
+ if(!AUC.open){AUC.log.unshift({t:Date.now(),n:o.name,c:o.cost,skip:true});AUC.log=AUC.log.slice(0,60);aucSave();render();try{addMessage('Case Hunter','🪙 '+o.name+' купил(а) аук, но приём закрыт — баллы не засчитаны (верни их вручную на Twitch)')}catch(e){}return}
+ bid(o)}
+
+/* ---------- Twitch EventSub: покупки наград за баллы ---------- */
+let es=null,lastKA=0,esRetry=null;
+function esStart(){
+ clearTimeout(esRetry);
+ if(typeof tw==='undefined'||!tw){setSt('Сначала войди через Twitch: Настройки → «Войти»',false);AUC.want=false;aucSave();render();return}
+ if(!(tw.scopes||[]).includes('channel:read:redemptions')){setSt('У входа нет права читать баллы. Настройки → «Выйти», затем «Войти» ещё раз и разреши все права.',false);AUC.want=false;aucSave();render();return}
+ AUC.want=true;aucSave();render();setSt('Подключаюсь к Twitch…');esOpen('wss://eventsub.wss.twitch.tv/ws',true)}
+function esStop(){AUC.want=false;aucSave();clearTimeout(esRetry);const s=es;es=null;if(s)try{s.close()}catch(e){}setSt('Отключено');render()}
+function esOpen(url,fresh){
+ const old=es,s=new WebSocket(url);es=s;lastKA=Date.now();
+ s.onmessage=ev=>{let m;try{m=JSON.parse(ev.data)}catch(e){return}
+  const t=m.metadata&&m.metadata.message_type,p=m.payload||{};lastKA=Date.now();
+  if(t==='session_welcome'){if(fresh)esSub(p.session.id);else{setSt('Подключено · баллы канала '+tw.login,true);if(old&&old!==s)try{old.close()}catch(e){}}}
+  else if(t==='session_reconnect'){esOpen(p.session.reconnect_url,false)}
+  else if(t==='notification'){const sub=p.subscription||{};if(sub.type==='channel.channel_points_custom_reward_redemption.add')onRedeem(p.event)}
+  else if(t==='revocation'){setSt('Twitch отозвал подписку ('+((p.subscription||{}).status||'?')+'). Войди заново и нажми «Подключить».',false)}};
+ s.onclose=()=>{if(es!==s)return;es=null;if(AUC.want){setSt('Связь потеряна, переподключаюсь…',false);esRetry=setTimeout(()=>{if(AUC.want&&!es)esStart()},4000)}};
+ s.onerror=()=>{}}
+async function esSub(sid){
+ try{const r=await fetch('https://api.twitch.tv/helix/eventsub/subscriptions',{method:'POST',headers:Object.assign({'Content-Type':'application/json'},H()),body:JSON.stringify({type:'channel.channel_points_custom_reward_redemption.add',version:'1',condition:{broadcaster_user_id:String(tw.id)},transport:{method:'websocket',session_id:sid}})});
+  if(r.ok){setSt('Подключено · баллы канала '+tw.login,true);return}
+  let j={};try{j=await r.json()}catch(e){}
+  const why=r.status===401?'токен недействителен — Настройки → «Выйти» и «Войти»':r.status===403?'нужен вход под аккаунтом стримера с правом на баллы — «Выйти» и «Войти» ещё раз':(j.message||'ошибка');
+  setSt('Twitch не принял подписку ('+r.status+'): '+why,false)}
+ catch(e){setSt('Нет связи с api.twitch.tv',false)}}
+setInterval(()=>{if(es&&es.readyState===1&&Date.now()-lastKA>45000)try{es.close()}catch(e){}},10000);
+window.aucAuto=()=>{if(AUC.want)esStart()};
+
+/* ---------- розыгрыш аука: взвешенный выбор через общий движок победителя ---------- */
+const _pn=poolNow;poolNow=function(normal){
+ if(!window.AUC_RUN||normal)return _pn.apply(this,arguments);
+ const rep=$('repWin').checked;
+ return list().filter(b=>!isBlk(b.login,b.uid,b.name)&&(rep||(!banned.has(lc(b.name))&&!declined.has(lc(b.name))))).map(b=>({name:b.name,login:b.login,uid:b.uid,sub:false,g:null,w:b.pts,ts:b.ts||0,time:hm(b.ts||Date.now())}))};
+const _dr=draw;draw=function(pool){
+ if(!window.AUC_RUN)return _dr.apply(this,arguments);
+ let w=pool.map(p=>Math.max(1,Math.round(p.w||1))),t=w.reduce((a,b)=>a+b,0);
+ if(t>2e9){const k=2e9/t;w=w.map(x=>Math.max(1,Math.floor(x*k)));t=w.reduce((a,b)=>a+b,0)}
+ let r=rnd(t),i=0;while(r>=w[i]){r-=w[i];i++}return pool[i]};
+const _rp=runPick;runPick=async function(m,cn,auc){
+ const t0=Date.now();window.AUC_RUN=!!auc;
+ try{return await _rp.apply(this,arguments)}
+ finally{if(auc&&lastPick&&lastPick.t>=t0)lastPick.auc=true;window.AUC_RUN=false}};
+window.aucTake=(e,w)=>{const k=lc(w.login||w.name),b=AUC.bids[k];if(!b)return;e.aucPts=b.pts;if(AUC.take){e.aucBid=JSON.stringify(b);delete AUC.bids[k]}aucSave();render()};
+window.aucRestore=e=>{let b;try{b=JSON.parse(e.aucBid)}catch(x){return}delete e.aucBid;if(!b)return;const k=lc(b.login),c=AUC.bids[k];if(c){c.pts+=b.pts;c.n=(c.n||0)+(b.n||0)}else AUC.bids[k]=b;aucSave();render()};
+window.aucCount=()=>list().length;
+function pick(){
+ if(busy){note('Сейчас идёт выбор победителя — дождись окончания.');return}
+ const L=list().filter(b=>!isBlk(b.login,b.uid,b.name));
+ if(!L.length){note('В ауке пока нет ставок.');return}
+ note('');spinMode=window.PICKMODE||'roulette';
+ runPick('instant',Math.max(1,Math.min(20,+AUC.winN||1)),true)}
+
+/* ---------- кнопки и поля ---------- */
+$('aucTitle').value=AUC.title;$('aucWinN').value=AUC.winN;$('aucTake').checked=!!AUC.take;$('aucSay').checked=!!AUC.say;
+$('aucTitle').oninput=()=>{AUC.title=$('aucTitle').value;aucSave()};
+$('aucWinN').oninput=()=>{AUC.winN=Math.max(1,Math.min(20,+$('aucWinN').value||1));aucSave()};
+$('aucTake').onchange=()=>{AUC.take=$('aucTake').checked;aucSave()};
+$('aucSay').onchange=()=>{AUC.say=$('aucSay').checked;aucSave()};
+$('aucConn').onclick=()=>AUC.want?esStop():esStart();
+$('aucOpenBtn').onclick=()=>{AUC.open=!AUC.open;aucSave();render()};
+$('aucPickBtn').onclick=pick;
+$('aucReset').onclick=()=>{if(!Object.keys(AUC.bids).length&&!AUC.log.length)return;if(!confirm('Сбросить все ставки и журнал аука?'))return;AUC.bids={};AUC.log=[];AUC.seen=[];aucSave();render()};
+$('aucAdd').onclick=()=>{const n=$('aucName').value.trim().replace(/^@/,''),c=Math.round(+$('aucPts').value||0);if(!n||!(c>0)){note('Впиши ник и баллы больше нуля.');return}note('');bid({login:n,name:n,cost:c,src:'manual'});$('aucName').value=''};
+$('aucTest').onclick=()=>{const n='test_'+(1000+rnd(9000));bid({id:'t'+Date.now()+Math.random(),login:n,name:n,cost:Math.round(+$('aucPts').value||0)||1000,src:'test'})};
+$('aucPts').addEventListener('keydown',e=>{if(e.key==='Enter')$('aucAdd').click()});
+render();setSt(AUC.want?'Ждём вход Twitch…':'Не подключено');
+})();
 </script>
 </body></html>
